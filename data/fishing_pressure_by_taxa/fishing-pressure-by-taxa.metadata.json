@@ -1,0 +1,33 @@
+{
+  "chart": {
+    "title": "Fishing intensity",
+    "subtitle": "Fishing intensity measured the extent to which a stock is being exploited. This is the fraction of the fish population that is caught in a given year.\n\nHere it's measured as the intensity divided by the intensity at the maximum sustainable yield – the level at which we can catch the maximum amount of fish without a decline in fish populations. A value of one is the optimal level to maximize fish catch without declining populations. Greater than one suggests overfishing.",
+    "citation": "RAM Legacy Stock Assessment Database (2021)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/fishing-pressure-by-taxa?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Tuna",
+      "Shrimps",
+      "Mackerels",
+      "Sharks and rays",
+      "Perch and rockfish",
+      "Cod and haddock"
+    ]
+  },
+  "columns": {
+    "fishing_pressure_mean_taxa": {
+      "titleShort": "fishing_pressure_mean_taxa",
+      "titleLong": "fishing_pressure_mean_taxa",
+      "unit": "",
+      "timespan": "1970-2018",
+      "type": "Numeric",
+      "owidVariableId": 1206306,
+      "shortName": "fishing_pressure_mean_taxa",
+      "lastUpdated": "2021-09-10",
+      "citationShort": "RAM Legacy Stock Assessment Database (2021) – processed by Our World in Data",
+      "citationLong": "RAM Legacy Stock Assessment Database (2021) – processed by Our World in Data. “fishing_pressure_mean_taxa” [dataset]. RAM Legacy Stock Assessment Database, “Marine stocks by region and taxa 4.495-assessment-only” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1206306.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-10-24",
+  "activeFilters": {}
+}

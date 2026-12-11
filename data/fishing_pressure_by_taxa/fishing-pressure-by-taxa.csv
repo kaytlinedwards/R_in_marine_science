@@ -1,0 +1,667 @@
+Entity,Year,fishing_pressure_mean_taxa
+Bivalves and gastropods,1970,0.065
+Bivalves and gastropods,1971,0.075
+Bivalves and gastropods,1972,0.09
+Bivalves and gastropods,1973,0.105
+Bivalves and gastropods,1974,0.13
+Bivalves and gastropods,1975,0.14
+Bivalves and gastropods,1976,0.12
+Bivalves and gastropods,1977,0.16
+Bivalves and gastropods,1978,0.22
+Bivalves and gastropods,1979,0.24
+Bivalves and gastropods,1980,0.28
+Bivalves and gastropods,1981,0.36
+Bivalves and gastropods,1982,0.26510474
+Bivalves and gastropods,1983,0.33
+Bivalves and gastropods,1984,0.45
+Bivalves and gastropods,1985,0.35
+Bivalves and gastropods,1986,0.32
+Bivalves and gastropods,1987,0.48
+Bivalves and gastropods,1988,0.51
+Bivalves and gastropods,1989,0.51
+Bivalves and gastropods,1990,0.56
+Bivalves and gastropods,1991,0.48
+Bivalves and gastropods,1992,0.525
+Bivalves and gastropods,1993,0.52
+Bivalves and gastropods,1994,0.565
+Bivalves and gastropods,1995,0.76019704
+Bivalves and gastropods,1996,0.73845583
+Bivalves and gastropods,1997,0.68
+Bivalves and gastropods,1998,0.6331719
+Bivalves and gastropods,1999,0.69
+Bivalves and gastropods,2000,0.54
+Bivalves and gastropods,2001,0.5
+Bivalves and gastropods,2002,0.47
+Bivalves and gastropods,2003,0.47
+Bivalves and gastropods,2004,0.53
+Bivalves and gastropods,2005,0.53
+Bivalves and gastropods,2006,0.48
+Bivalves and gastropods,2007,0.43
+Bivalves and gastropods,2008,0.53
+Bivalves and gastropods,2009,0.578517
+Bivalves and gastropods,2010,0.47
+Bivalves and gastropods,2011,0.51
+Bivalves and gastropods,2012,0.675
+Bivalves and gastropods,2013,0.57001567
+Bivalves and gastropods,2014,0.895
+Bivalves and gastropods,2015,1.9654264
+"Cephalopods (e.g. octopus, squid)",1971,0.004280602
+"Cephalopods (e.g. octopus, squid)",1972,0.030721843
+"Cephalopods (e.g. octopus, squid)",1973,0.057200965
+"Cephalopods (e.g. octopus, squid)",1974,0.22274284
+"Cephalopods (e.g. octopus, squid)",1975,0.22880386
+"Cephalopods (e.g. octopus, squid)",1976,0.27415422
+"Cephalopods (e.g. octopus, squid)",1977,0.43319106
+"Cephalopods (e.g. octopus, squid)",1978,0.4246162
+"Cephalopods (e.g. octopus, squid)",1979,0.57698596
+"Cephalopods (e.g. octopus, squid)",1980,0.39460787
+"Cephalopods (e.g. octopus, squid)",1981,0.5065622
+"Cephalopods (e.g. octopus, squid)",1982,0.6592413
+"Cephalopods (e.g. octopus, squid)",1983,0.49092707
+"Cephalopods (e.g. octopus, squid)",1984,0.40269586
+"Cephalopods (e.g. octopus, squid)",1985,0.6946528
+"Cephalopods (e.g. octopus, squid)",1986,0.6434642
+"Cephalopods (e.g. octopus, squid)",1987,0.9290273
+"Cephalopods (e.g. octopus, squid)",1988,0.73940307
+"Cephalopods (e.g. octopus, squid)",1989,0.7163951
+"Cephalopods (e.g. octopus, squid)",1990,0.51549524
+"Cephalopods (e.g. octopus, squid)",1991,0.63968414
+"Cephalopods (e.g. octopus, squid)",1992,0.57233775
+"Cephalopods (e.g. octopus, squid)",1993,1.0051061
+"Cephalopods (e.g. octopus, squid)",1994,0.5045652
+"Cephalopods (e.g. octopus, squid)",1995,0.88801193
+"Cephalopods (e.g. octopus, squid)",1996,0.8815044
+"Cephalopods (e.g. octopus, squid)",1997,0.6111177
+"Cephalopods (e.g. octopus, squid)",1998,0.68338466
+"Cephalopods (e.g. octopus, squid)",1999,0.56262344
+"Cephalopods (e.g. octopus, squid)",2000,0.49162656
+"Cephalopods (e.g. octopus, squid)",2001,0.52655196
+"Cephalopods (e.g. octopus, squid)",2002,0.52433383
+"Cephalopods (e.g. octopus, squid)",2003,0.46152335
+"Cephalopods (e.g. octopus, squid)",2004,0.52554053
+"Cephalopods (e.g. octopus, squid)",2005,0.4864691
+"Cephalopods (e.g. octopus, squid)",2006,0.41019222
+"Cephalopods (e.g. octopus, squid)",2007,0.43762526
+"Cephalopods (e.g. octopus, squid)",2008,0.4364093
+"Cephalopods (e.g. octopus, squid)",2009,0.39326465
+"Cephalopods (e.g. octopus, squid)",2010,0.4208953
+"Cephalopods (e.g. octopus, squid)",2011,0.642238
+"Cephalopods (e.g. octopus, squid)",2012,0.4266801
+"Cephalopods (e.g. octopus, squid)",2013,0.52235323
+"Cephalopods (e.g. octopus, squid)",2014,0.5373825
+Cod and haddock,1970,0.88053095
+Cod and haddock,1971,1.1193537
+Cod and haddock,1972,1.1305555
+Cod and haddock,1973,0.96666664
+Cod and haddock,1974,1.1666893
+Cod and haddock,1975,1.095
+Cod and haddock,1976,1.2680851
+Cod and haddock,1977,0.97042125
+Cod and haddock,1978,1.0026649
+Cod and haddock,1979,1.0448718
+Cod and haddock,1980,1.3142858
+Cod and haddock,1981,1.1333333
+Cod and haddock,1982,1.2821198
+Cod and haddock,1983,1.3847826
+Cod and haddock,1984,1.2913624
+Cod and haddock,1985,1.3109745
+Cod and haddock,1986,1.4
+Cod and haddock,1987,1.5563495
+Cod and haddock,1988,1.5124121
+Cod and haddock,1989,1.4014676
+Cod and haddock,1990,1.5666667
+Cod and haddock,1991,1.7153629
+Cod and haddock,1992,1.7259591
+Cod and haddock,1993,1.5186346
+Cod and haddock,1994,1.317174
+Cod and haddock,1995,1.2085106
+Cod and haddock,1996,1.2
+Cod and haddock,1997,1.2771739
+Cod and haddock,1998,1.3807143
+Cod and haddock,1999,1.3428571
+Cod and haddock,2000,1.3695652
+Cod and haddock,2001,1.4294
+Cod and haddock,2002,1.3777174
+Cod and haddock,2003,1.2895349
+Cod and haddock,2004,1.2427579
+Cod and haddock,2005,1.2036622
+Cod and haddock,2006,1.3791068
+Cod and haddock,2007,1.4090301
+Cod and haddock,2008,1.4201899
+Cod and haddock,2009,1.3888888
+Cod and haddock,2010,1.3
+Cod and haddock,2011,1.0528493
+Cod and haddock,2012,0.9894928
+Cod and haddock,2013,0.8662207
+Cod and haddock,2014,0.83258927
+Cod and haddock,2015,0.8675
+Cod and haddock,2016,0.9803557
+Cod and haddock,2017,1.0519713
+Cod and haddock,2018,0.8945
+Crabs and lobsters,1970,0.9507699
+Crabs and lobsters,1971,0.9957332
+Crabs and lobsters,1972,0.943075
+Crabs and lobsters,1973,0.8280395
+Crabs and lobsters,1974,0.9374703
+Crabs and lobsters,1975,0.82596505
+Crabs and lobsters,1976,0.97063065
+Crabs and lobsters,1977,0.97210264
+Crabs and lobsters,1978,1.1808219
+Crabs and lobsters,1979,0.9107066
+Crabs and lobsters,1980,0.93969715
+Crabs and lobsters,1981,0.8869578
+Crabs and lobsters,1982,0.78277403
+Crabs and lobsters,1983,0.95518684
+Crabs and lobsters,1984,0.8879238
+Crabs and lobsters,1985,0.90010524
+Crabs and lobsters,1986,0.93450814
+Crabs and lobsters,1987,0.9101321
+Crabs and lobsters,1988,0.91591245
+Crabs and lobsters,1989,0.67522645
+Crabs and lobsters,1990,0.8643189
+Crabs and lobsters,1991,0.9798455
+Crabs and lobsters,1992,0.7635687
+Crabs and lobsters,1993,1.0330997
+Crabs and lobsters,1994,0.9923572
+Crabs and lobsters,1995,0.87151605
+Crabs and lobsters,1996,1.1342105
+Crabs and lobsters,1997,1.0421053
+Crabs and lobsters,1998,1.1394737
+Crabs and lobsters,1999,0.8772727
+Crabs and lobsters,2000,0.8444759
+Crabs and lobsters,2001,0.8393004
+Crabs and lobsters,2002,0.77272725
+Crabs and lobsters,2003,0.7568662
+Crabs and lobsters,2004,0.7222222
+Crabs and lobsters,2005,0.77444386
+Crabs and lobsters,2006,0.8636364
+Crabs and lobsters,2007,0.93235296
+Crabs and lobsters,2008,0.81333333
+Crabs and lobsters,2009,0.9830508
+Crabs and lobsters,2010,0.8076923
+Crabs and lobsters,2011,0.71867806
+Crabs and lobsters,2012,0.90179306
+Crabs and lobsters,2013,0.7453125
+Crabs and lobsters,2014,0.8421875
+Crabs and lobsters,2015,0.75133395
+Crabs and lobsters,2016,0.8119658
+Crabs and lobsters,2017,0.8898305
+Flounder,1970,1
+Flounder,1971,1.0015304
+Flounder,1972,1.0435662
+Flounder,1973,1.031891
+Flounder,1974,0.9714442
+Flounder,1975,1.0002036
+Flounder,1976,1.0769231
+Flounder,1977,0.937927
+Flounder,1978,1
+Flounder,1979,0.83161515
+Flounder,1980,1.022
+Flounder,1981,1.1280217
+Flounder,1982,1.0002036
+Flounder,1983,1.0271429
+Flounder,1984,1.0504639
+Flounder,1985,0.9357143
+Flounder,1986,1.0037309
+Flounder,1987,1.05
+Flounder,1988,1.1480962
+Flounder,1989,1.34
+Flounder,1990,1.3057915
+Flounder,1991,1.0669776
+Flounder,1992,1.06
+Flounder,1993,1.1323168
+Flounder,1994,1.1328125
+Flounder,1995,1.1107523
+Flounder,1996,1.14
+Flounder,1997,1.0750777
+Flounder,1998,1.0137457
+Flounder,1999,1.1065292
+Flounder,2000,1.1207706
+Flounder,2001,1.0664566
+Flounder,2002,1.1328125
+Flounder,2003,1.1614286
+Flounder,2004,1.0107235
+Flounder,2005,1.1538461
+Flounder,2006,1.1785715
+Flounder,2007,1.055
+Flounder,2008,1.0836667
+Flounder,2009,0.9691982
+Flounder,2010,0.92141336
+Flounder,2011,0.92690223
+Flounder,2012,0.934
+Flounder,2013,0.94142854
+Flounder,2014,0.79037803
+Flounder,2015,0.6
+Flounder,2016,0.78695655
+Flounder,2017,0.8260838
+Flounder,2018,0.20004073
+Forage fish,1970,0.6825
+Forage fish,1971,0.78564197
+Forage fish,1972,0.6831789
+Forage fish,1973,0.8499304
+Forage fish,1974,0.8019556
+Forage fish,1975,0.85693216
+Forage fish,1976,1.121392
+Forage fish,1977,1.0236038
+Forage fish,1978,1
+Forage fish,1979,0.9054115
+Forage fish,1980,0.82917416
+Forage fish,1981,0.8230769
+Forage fish,1982,0.788693
+Forage fish,1983,0.8355795
+Forage fish,1984,0.9521531
+Forage fish,1985,0.733428
+Forage fish,1986,0.7807692
+Forage fish,1987,0.91591394
+Forage fish,1988,0.85384613
+Forage fish,1989,1
+Forage fish,1990,0.83127564
+Forage fish,1991,0.8490025
+Forage fish,1992,0.9051515
+Forage fish,1993,0.8541667
+Forage fish,1994,0.8720011
+Forage fish,1995,0.9673116
+Forage fish,1996,0.8827028
+Forage fish,1997,0.9852549
+Forage fish,1998,0.9041953
+Forage fish,1999,0.92625
+Forage fish,2000,0.9047619
+Forage fish,2001,0.7502507
+Forage fish,2002,0.92444956
+Forage fish,2003,0.875
+Forage fish,2004,0.91644204
+Forage fish,2005,0.7619048
+Forage fish,2006,0.8520626
+Forage fish,2007,0.82
+Forage fish,2008,0.7135592
+Forage fish,2009,0.8201754
+Forage fish,2010,0.76768064
+Forage fish,2011,0.7440696
+Forage fish,2012,0.7375952
+Forage fish,2013,0.7277628
+Forage fish,2014,0.775
+Forage fish,2015,0.8125
+Forage fish,2016,0.71
+Forage fish,2017,0.80818
+Forage fish,2018,0.7328814
+Mackerels,1970,0.333227
+Mackerels,1971,0.42176086
+Mackerels,1972,0.3831657
+Mackerels,1973,0.55863637
+Mackerels,1974,0.54713637
+Mackerels,1975,0.6604546
+Mackerels,1976,0.84831893
+Mackerels,1977,0.90909094
+Mackerels,1978,0.8217242
+Mackerels,1979,0.8426851
+Mackerels,1980,0.93601745
+Mackerels,1981,0.9190476
+Mackerels,1982,0.9238095
+Mackerels,1983,0.9777778
+Mackerels,1984,0.8888889
+Mackerels,1985,0.95714283
+Mackerels,1986,1.1111112
+Mackerels,1987,1.0681572
+Mackerels,1988,1.0916222
+Mackerels,1989,1.1337302
+Mackerels,1990,1.1466819
+Mackerels,1991,1.2106879
+Mackerels,1992,1.1003137
+Mackerels,1993,1.0715839
+Mackerels,1994,1.3018868
+Mackerels,1995,1.3256484
+Mackerels,1996,1.4074074
+Mackerels,1997,1.352381
+Mackerels,1998,1.2432432
+Mackerels,1999,1.182933
+Mackerels,2000,1.2595261
+Mackerels,2001,1.3006756
+Mackerels,2002,1.2244283
+Mackerels,2003,1.1038538
+Mackerels,2004,1.0305306
+Mackerels,2005,1.2654321
+Mackerels,2006,1.2222222
+Mackerels,2007,1.2804668
+Mackerels,2008,1.2264158
+Mackerels,2009,1.3179257
+Mackerels,2010,1.2037038
+Mackerels,2011,1.174074
+Mackerels,2012,1.1505331
+Mackerels,2013,1.2037038
+Mackerels,2014,1.054054
+Mackerels,2015,1.1239194
+Mackerels,2016,1.0576464
+Mackerels,2017,1.0185186
+Mackerels,2018,1.037037
+Other marine fish,1970,0
+Other marine fish,1971,0
+Other marine fish,1972,0
+Other marine fish,1973,0.0045808638
+Other marine fish,1974,0.008029527
+Other marine fish,1975,0.012088233
+Other marine fish,1976,0.028815884
+Other marine fish,1977,0.036865436
+Other marine fish,1978,0.04623996
+Other marine fish,1979,0.055119906
+Other marine fish,1980,0.07087248
+Other marine fish,1981,0.123084955
+Other marine fish,1982,0.14593779
+Other marine fish,1983,0.18555556
+Other marine fish,1984,0.28508
+Other marine fish,1985,0.36532596
+Other marine fish,1986,0.381005
+Other marine fish,1987,0.3276969
+Other marine fish,1988,0.44996333
+Other marine fish,1989,0.585
+Other marine fish,1990,0.6041667
+Other marine fish,1991,0.6596128
+Other marine fish,1992,0.7281094
+Other marine fish,1993,0.7810437
+Other marine fish,1994,0.73042405
+Other marine fish,1995,0.6952868
+Other marine fish,1996,0.81769407
+Other marine fish,1997,0.898
+Other marine fish,1998,0.79070157
+Other marine fish,1999,0.86
+Other marine fish,2000,0.879
+Other marine fish,2001,0.76667297
+Other marine fish,2002,0.8467085
+Other marine fish,2003,0.91
+Other marine fish,2004,0.8833607
+Other marine fish,2005,0.9156242
+Other marine fish,2006,0.8100122
+Other marine fish,2007,0.77929366
+Other marine fish,2008,0.726
+Other marine fish,2009,0.7836229
+Other marine fish,2010,0.684518
+Other marine fish,2011,0.5541667
+Other marine fish,2012,0.75816995
+Other marine fish,2013,0.6928105
+Other marine fish,2014,0.56
+Other marine fish,2015,0.65435
+Other marine fish,2016,0.665
+Other marine fish,2017,0.68
+Other marine fish,2018,0.67
+Other marine percoidids,1970,0.7962963
+Other marine percoidids,1971,0.59170616
+Other marine percoidids,1972,0.47914165
+Other marine percoidids,1973,0.51499075
+Other marine percoidids,1974,0.4801508
+Other marine percoidids,1975,0.4398581
+Other marine percoidids,1976,0.5600174
+Other marine percoidids,1977,0.70550334
+Other marine percoidids,1978,0.8810804
+Other marine percoidids,1979,1.247338
+Other marine percoidids,1980,1.3940836
+Other marine percoidids,1981,1.2300113
+Other marine percoidids,1982,1.8686441
+Other marine percoidids,1983,1.7084745
+Other marine percoidids,1984,1.8881356
+Other marine percoidids,1985,1.6225535
+Other marine percoidids,1986,1.6032681
+Other marine percoidids,1987,1.5341654
+Other marine percoidids,1988,1.690017
+Other marine percoidids,1989,1.6224753
+Other marine percoidids,1990,1.5118421
+Other marine percoidids,1991,1.6231947
+Other marine percoidids,1992,1.6437827
+Other marine percoidids,1993,1.5139112
+Other marine percoidids,1994,1.4799612
+Other marine percoidids,1995,1.4751986
+Other marine percoidids,1996,1.4292897
+Other marine percoidids,1997,1.6338521
+Other marine percoidids,1998,1.4833641
+Other marine percoidids,1999,1.2434882
+Other marine percoidids,2000,1.3569518
+Other marine percoidids,2001,1.3328238
+Other marine percoidids,2002,1.3120555
+Other marine percoidids,2003,1.3802185
+Other marine percoidids,2004,1.3627119
+Other marine percoidids,2005,1.528125
+Other marine percoidids,2006,1.4869821
+Other marine percoidids,2007,1.32
+Other marine percoidids,2008,1.3485714
+Other marine percoidids,2009,1.1265241
+Other marine percoidids,2010,1.313996
+Other marine percoidids,2011,1.3020908
+Other marine percoidids,2012,1.3980505
+Other marine percoidids,2013,1.340242
+Other marine percoidids,2014,1.2807882
+Other marine percoidids,2015,0.7693067
+Other marine percoidids,2016,0.63029695
+Other marine percoidids,2017,0.591133
+Other scorpaenids,1970,0.68797
+Other scorpaenids,1971,0.7386299
+Other scorpaenids,1972,0.9234545
+Other scorpaenids,1973,0.49240375
+Other scorpaenids,1974,0.5872727
+Other scorpaenids,1975,1
+Other scorpaenids,1976,1.168
+Other scorpaenids,1977,0.7990909
+Other scorpaenids,1978,0.8259091
+Other scorpaenids,1979,1.072307
+Other scorpaenids,1980,0.8009091
+Other scorpaenids,1981,0.7740909
+Other scorpaenids,1982,0.8575997
+Other scorpaenids,1983,0.821
+Other scorpaenids,1984,0.7781818
+Other scorpaenids,1985,0.9038182
+Other scorpaenids,1986,0.9020909
+Other scorpaenids,1987,0.8219496
+Other scorpaenids,1988,0.7465032
+Other scorpaenids,1989,0.7125646
+Other scorpaenids,1990,0.8618182
+Other scorpaenids,1991,0.8963636
+Other scorpaenids,1992,0.8890909
+Other scorpaenids,1993,0.81454545
+Other scorpaenids,1994,0.79636365
+Other scorpaenids,1995,0.8509091
+Other scorpaenids,1996,1.0545454
+Other scorpaenids,1997,0.92
+Other scorpaenids,1998,0.7714286
+Other scorpaenids,1999,0.8
+Other scorpaenids,2000,0.6359223
+Other scorpaenids,2001,0.6111111
+Other scorpaenids,2002,0.6530316
+Other scorpaenids,2003,0.6981818
+Other scorpaenids,2004,0.5554367
+Other scorpaenids,2005,0.42628205
+Other scorpaenids,2006,0.4715957
+Other scorpaenids,2007,0.35514686
+Other scorpaenids,2008,0.38525763
+Other scorpaenids,2009,0.67094016
+Other scorpaenids,2010,0.6645299
+Other scorpaenids,2011,0.7884173
+Other scorpaenids,2012,0.75779253
+Other scorpaenids,2013,0.66015553
+Other scorpaenids,2014,0.642
+Other scorpaenids,2015,2.7690587
+Perch and rockfish,1970,0.54542375
+Perch and rockfish,1971,0.60582525
+Perch and rockfish,1972,0.75703025
+Perch and rockfish,1973,0.72
+Perch and rockfish,1974,0.808
+Perch and rockfish,1975,0.74815595
+Perch and rockfish,1976,0.85714287
+Perch and rockfish,1977,0.671831
+Perch and rockfish,1978,0.61914283
+Perch and rockfish,1979,0.6245
+Perch and rockfish,1980,0.81875
+Perch and rockfish,1981,0.966
+Perch and rockfish,1982,0.8137931
+Perch and rockfish,1983,0.86
+Perch and rockfish,1984,0.7739849
+Perch and rockfish,1985,0.8971055
+Perch and rockfish,1986,0.925
+Perch and rockfish,1987,0.848
+Perch and rockfish,1988,1.0351325
+Perch and rockfish,1989,1.18
+Perch and rockfish,1990,1.305
+Perch and rockfish,1991,1.0517045
+Perch and rockfish,1992,1.118
+Perch and rockfish,1993,1.1751932
+Perch and rockfish,1994,1.0868133
+Perch and rockfish,1995,0.90968704
+Perch and rockfish,1996,0.8770492
+Perch and rockfish,1997,0.7425097
+Perch and rockfish,1998,0.79021657
+Perch and rockfish,1999,0.6214015
+Perch and rockfish,2000,0.549
+Perch and rockfish,2001,0.476
+Perch and rockfish,2002,0.42471454
+Perch and rockfish,2003,0.41883785
+Perch and rockfish,2004,0.3310811
+Perch and rockfish,2005,0.293
+Perch and rockfish,2006,0.332
+Perch and rockfish,2007,0.3440909
+Perch and rockfish,2008,0.29919517
+Perch and rockfish,2009,0.336
+Perch and rockfish,2010,0.2857143
+Perch and rockfish,2011,0.298
+Perch and rockfish,2012,0.33295456
+Perch and rockfish,2013,0.286
+Perch and rockfish,2014,0.26363507
+Perch and rockfish,2015,0.42543927
+Perch and rockfish,2016,0.69403046
+Perch and rockfish,2017,0.7156796
+Perch and rockfish,2018,0.6587838
+Sharks and rays,1970,0.33462614
+Sharks and rays,1971,0.308
+Sharks and rays,1972,0.563
+Sharks and rays,1973,0.42
+Sharks and rays,1974,0.42
+Sharks and rays,1975,0.51
+Sharks and rays,1976,0.605
+Sharks and rays,1977,0.72888887
+Sharks and rays,1978,1.0213158
+Sharks and rays,1979,0.78119695
+Sharks and rays,1980,0.8819444
+Sharks and rays,1981,0.52
+Sharks and rays,1982,0.42631578
+Sharks and rays,1983,0.66842103
+Sharks and rays,1984,0.39125
+Sharks and rays,1985,1.0592593
+Sharks and rays,1986,0.8740741
+Sharks and rays,1987,1.0631579
+Sharks and rays,1988,0.7263158
+Sharks and rays,1989,1.1628639
+Sharks and rays,1990,0.9969355
+Sharks and rays,1991,1.0421053
+Sharks and rays,1992,1.2741935
+Sharks and rays,1993,1.1627907
+Sharks and rays,1994,1.340164
+Sharks and rays,1995,1.7596899
+Sharks and rays,1996,1.6875
+Sharks and rays,1997,2.1320755
+Sharks and rays,1998,1.5
+Sharks and rays,1999,1.615
+Sharks and rays,2000,1.8777778
+Sharks and rays,2001,1.3
+Sharks and rays,2002,1.285
+Sharks and rays,2003,1.1962963
+Sharks and rays,2004,1.245
+Sharks and rays,2005,1.7576613
+Sharks and rays,2006,1.119086
+Sharks and rays,2007,0.7709677
+Sharks and rays,2008,0.6
+Sharks and rays,2009,0.69
+Sharks and rays,2010,0.5198276
+Sharks and rays,2011,0.49387932
+Sharks and rays,2012,0.725994
+Sharks and rays,2013,0.6106557
+Sharks and rays,2014,0.11209677
+Sharks and rays,2015,0.8770492
+Shrimps,1970,0.74538743
+Shrimps,1971,0.108487085
+Shrimps,1972,0.0186
+Shrimps,1973,0.0185
+Shrimps,1974,0.021
+Shrimps,1975,0.049446493
+Shrimps,1976,0.04797048
+Shrimps,1977,0.14944649
+Shrimps,1978,0.22177121
+Shrimps,1979,0.0846
+Shrimps,1980,0.14354244
+Shrimps,1981,0.0893
+Shrimps,1982,0.113
+Shrimps,1983,0.77490777
+Shrimps,1984,0.4007334
+Shrimps,1985,0.5238806
+Shrimps,1986,0.58908045
+Shrimps,1987,0.6321839
+Shrimps,1988,0.6164336
+Shrimps,1989,0.6834902
+Shrimps,1990,0.5316092
+Shrimps,1991,0.57758623
+Shrimps,1992,0.64023435
+Shrimps,1993,0.5975992
+Shrimps,1994,0.63505745
+Shrimps,1995,0.5653967
+Shrimps,1996,0.44827586
+Shrimps,1997,0.57471263
+Shrimps,1998,0.505593
+Shrimps,1999,0.4550784
+Shrimps,2000,0.51027584
+Shrimps,2001,0.4649589
+Shrimps,2002,0.49103677
+Shrimps,2003,0.47542825
+Shrimps,2004,0.5583077
+Shrimps,2005,0.5392491
+Shrimps,2006,0.535914
+Shrimps,2007,0.43292558
+Shrimps,2008,0.41193888
+Shrimps,2009,0.4126385
+Shrimps,2010,0.40886343
+Shrimps,2011,0.73052543
+Shrimps,2012,0.88021976
+Shrimps,2013,0.7620109
+Shrimps,2014,0.9164835
+Shrimps,2015,0.5885357
+Shrimps,2016,0.49446493
+Tuna,1970,0.359
+Tuna,1971,0.2775
+Tuna,1972,0.273
+Tuna,1973,0.336
+Tuna,1974,0.394
+Tuna,1975,0.35
+Tuna,1976,0.389
+Tuna,1977,0.3405
+Tuna,1978,0.382
+Tuna,1979,0.3045
+Tuna,1980,0.386
+Tuna,1981,0.444
+Tuna,1982,0.45406535
+Tuna,1983,0.414
+Tuna,1984,0.52
+Tuna,1985,0.4955
+Tuna,1986,0.565
+Tuna,1987,0.6218083
+Tuna,1988,0.7325
+Tuna,1989,0.689
+Tuna,1990,0.663951
+Tuna,1991,0.6988612
+Tuna,1992,0.68323636
+Tuna,1993,0.67987084
+Tuna,1994,0.73
+Tuna,1995,0.84
+Tuna,1996,0.778
+Tuna,1997,0.85
+Tuna,1998,0.917
+Tuna,1999,0.93
+Tuna,2000,0.925
+Tuna,2001,1
+Tuna,2002,1
+Tuna,2003,1.0582368
+Tuna,2004,0.96668786
+Tuna,2005,1.02
+Tuna,2006,0.92
+Tuna,2007,0.854
+Tuna,2008,0.8635
+Tuna,2009,0.8255999
+Tuna,2010,0.79
+Tuna,2011,0.80614835
+Tuna,2012,0.76627326
+Tuna,2013,0.696
+Tuna,2014,0.77
+Tuna,2015,0.755
+Tuna,2016,0.8735
